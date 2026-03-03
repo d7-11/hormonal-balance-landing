@@ -1,0 +1,211 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #faf8f3;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #1E3418;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 900;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  
+  /* Custom colors for hormonal wellness landing page */
+  --emerald: #35534a;
+  --teal: #7e956c;
+  --soft-rose: #ff676c;
+  --warm-sand: #d4c5b0;
+  --milk: #faf9f7;
+  --light-beige: #f5f2ed;
+  --soft-grey: #e8e6e3;
+  
+  /* Brand Colors - Primary */
+  --brand-primary: #35534a;
+  --brand-primary-light: #7e956c;
+  --brand-primary-dark: #0f3d37;
+  
+  /* Brand Colors - Accent */
+  --brand-accent-pink: #ff676c;
+  --brand-accent-beige: #d4c5b0;
+  --brand-accent-pamkin: #f44030;
+  
+  /* Background Colors */
+  --bg-milk: #faf9f7;
+  --bg-light-beige: #f5f2ed;
+  --bg-soft-grey: #e8e6e3;
+  --bg-white: #ffffff;
+  
+  /* Text Colors */
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --text-white: #ffffff;
+  --text-on-dark: rgba(255, 255, 255, 0.9);
+  
+  /* Gradient Variables */
+  --gradient-primary: linear-gradient(to right, var(--brand-primary), var(--brand-primary-light));
+  --gradient-primary-br: linear-gradient(to bottom right, var(--brand-primary), var(--brand-primary-light));
+  --gradient-accent-warm: linear-gradient(to bottom right, var(--brand-accent-pink), var(--brand-accent-beige));
+  --gradient-accent-cool: linear-gradient(to bottom right, var(--brand-accent-beige), var(--brand-primary-light));
+  --gradient-background: linear-gradient(to bottom right, var(--bg-milk), var(--bg-light-beige), var(--bg-soft-grey));
+  --gradient-background-subtle: linear-gradient(to bottom, var(--bg-white), var(--bg-light-beige), var(--bg-white));
+  
+  /* Opacity Variants */
+  --primary-opacity-10: rgba(26, 90, 82, 0.1);
+  --primary-opacity-20: rgba(26, 90, 82, 0.2);
+  --primary-light-opacity-10: rgba(74, 157, 148, 0.1);
+  --white-opacity-60: rgba(255, 255, 255, 0.6);
+  --white-opacity-90: rgba(255, 255, 255, 0.9);
+  --white-opacity-95: rgba(255, 255, 255, 0.95);
+  
+  /* Shadow Variables */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+@theme inline {
+  /* Base semantic colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* 🔥 ДОДАЄМО BRAND */
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-light: var(--brand-primary-light);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+
+  --color-brand-accent-pamkin: var(--brand-accent-pamkin);
+  --color-brand-accent-pink: var(--brand-accent-pink);
+  --color-brand-accent-beige: var(--brand-accent-beige);
+
+  /* Text semantic */
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+
+  /* Radius */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: 58px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 0.8;
+    text-align: center;
+    margin: 0;
+
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}

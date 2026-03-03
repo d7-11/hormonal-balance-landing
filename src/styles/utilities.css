@@ -1,0 +1,106 @@
+/* Utility classes for using CSS variables in components */
+
+/* Background Utilities */
+.bg-brand-primary {
+  background-color: var(--brand-primary);
+}
+
+.bg-brand-primary-light {
+  background-color: var(--brand-primary-light);
+}
+
+.bg-brand-accent-pink {
+  background-color: var(--brand-accent-pink);
+}
+
+.bg-brand-accent-beige {
+  background-color: var(--brand-accent-beige);
+}
+
+.bg-milk {
+  background-color: var(--bg-milk);
+}
+
+.bg-light-beige {
+  background-color: var(--bg-light-beige);
+}
+
+.bg-soft-grey {
+  background-color: var(--bg-soft-grey);
+}
+
+/* Gradient Utilities */
+.bg-gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.bg-gradient-primary-br {
+  background: var(--gradient-primary-br);
+}
+
+.bg-gradient-accent-warm {
+  background: var(--gradient-accent-warm);
+}
+
+.bg-gradient-accent-cool {
+  background: var(--gradient-accent-cool);
+}
+
+.bg-gradient-background {
+  background: var(--gradient-background);
+}
+
+.bg-gradient-background-subtle {
+  background: var(--gradient-background-subtle);
+}
+
+/* Text Color Utilities */
+.text-brand-primary {
+  color: var(--brand-primary);
+}
+
+.text-brand-primary-light {
+  color: var(--brand-primary-light);
+}
+
+.text-brand-accent-beige {
+  color: var(--brand-accent-beige);
+}
+
+.text-on-dark {
+  color: var(--text-on-dark);
+}
+
+/* Border Color Utilities */
+.border-brand-primary {
+  border-color: var(--brand-primary);
+}
+
+.border-primary-opacity-20 {
+  border-color: var(--primary-opacity-20);
+}
+
+/* Opacity Background Utilities */
+.bg-primary-opacity-10 {
+  background-color: var(--primary-opacity-10);
+}
+
+.bg-primary-opacity-20 {
+  background-color: var(--primary-opacity-20);
+}
+
+.bg-primary-light-opacity-10 {
+  background-color: var(--primary-light-opacity-10);
+}
+
+.bg-white-opacity-60 {
+  background-color: var(--white-opacity-60);
+}
+
+.bg-white-opacity-90 {
+  background-color: var(--white-opacity-90);
+}
+
+.bg-white-opacity-95 {
+  background-color: var(--white-opacity-95);
+}
